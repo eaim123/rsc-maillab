@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build / packaging
+build/
+build-deb/
+dist/
+*.deb
+*.tar.gz
+*.sha256
+
+# Backups
+backups/
+*.before-*
+*.bak
+*.backup
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials / secrets
+.env
+.env.*
+*.secret
+credentials.json
+secrets.json
+
+# Gmail credentials
+*app-password*
+*app_password*
+
+# Temporary files
+*.tmp
+*.log
+
+# Archivos de prueba locales
+lista-prueba.txt
+
+# Puntos de restauración internos
+*.before-*
+*.bak-before-*
+*.bak
